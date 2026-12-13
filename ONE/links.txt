@@ -1,0 +1,33 @@
+================================================================================
+TEAM ONE — SHARED LINKS & EXTERNAL RESOURCES
+Course : AI 407: Natural Language Processing (Fall 2026)
+School : Pharos University in Alexandria — Faculty of Computer Science & AI
+Team   : ONE — Omar Samy (202301669), Mohamed Ibrahim (202301880), Yousef Omar (202301858)
+================================================================================
+
+1. NIH MedQuAD Dataset (Raw / Cleaned CSV on Google Drive — View Access Enabled):
+   https://drive.google.com/drive/folders/REPLACE_WITH_TEAM_ONE_DATASET_FOLDER_ID
+
+2. Pre-trained Classical Model Artifacts (`medical_qa_retriever.joblib` on Google Drive):
+   https://drive.google.com/drive/folders/REPLACE_WITH_TEAM_ONE_ARTIFACTS_FOLDER_ID
+
+3. Official NIH MedQuAD Source Repository (Reference):
+   https://github.com/abachaa/MedQuAD
+
+4. Live Streamlit Demo / Colab Launcher Notebook Link:
+   - Google Colab Demo Notebook (`05_demo.ipynb`):
+     https://colab.research.google.com/drive/REPLACE_WITH_TEAM_ONE_DEMO_NOTEBOOK_ID
+   - Recorded 3-Minute Live Demo Backup Video (Google Drive):
+     https://drive.google.com/file/d/REPLACE_WITH_TEAM_ONE_DEMO_VIDEO_ID/view
+
+5. Presentation Slides Deck (Google Slides / PDF):
+   https://drive.google.com/file/d/REPLACE_WITH_TEAM_ONE_SLIDES_ID/view
+
+================================================================================
+INSTRUCTIONS BEFORE FINAL ZIP SUBMISSION (`NLP_Project_ONE.zip`):
+- Replace each `REPLACE_WITH_TEAM_ONE_*` placeholder above with your live Google
+  Drive / Colab URLs.
+- Set sharing permissions on all Drive links to "Anyone with the link -> Viewer"
+  so Dr. Rana Abdelghani, Eng. Esraa Habiba, and Eng. Filopater Hany can access
+  the dataset and demo without permission prompts.
+================================================================================

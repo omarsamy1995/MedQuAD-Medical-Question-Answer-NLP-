@@ -1,0 +1,6 @@
+config_name,remove_stopwords,preserve_negations,normalization,vocab_size,val_macro_f1,val_weighted_f1,val_accuracy
+no_stopword_removal,False,True,lemmatize,8383,0.9993,0.9992,0.9992
+minimal_lowercase_only,False,True,none,8302,0.9988,0.9988,0.9988
+full_lemma_neg_preserved,True,True,lemmatize,7065,0.9448,0.9776,0.9787
+stopwords_without_negations,True,False,lemmatize,7064,0.9448,0.9776,0.9787
+porter_stemming,True,True,stem,7030,0.9448,0.9776,0.9787

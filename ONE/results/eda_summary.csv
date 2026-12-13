@@ -1,0 +1,8 @@
+metric,value
+Total Clean Q&A Pairs,16357.0
+Unique question_type Classes,15.0
+Median Question Length (words),8.0
+Mean Question Length (words),8.2
+Median Answer Length (words),138.0
+Mean Answer Length (words),200.4
+95th Percentile Answer Length (words),517.2

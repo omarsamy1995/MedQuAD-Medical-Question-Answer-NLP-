@@ -1,0 +1,10 @@
+clinical_term,nearest_neighbors
+diabetes,"mellitus (0.66), prediabetes (0.58), insulin (0.52), dm (0.52), 18008608747 (0.51), type2 (0.51)"
+insulin,"resistance (0.76), prediabetes (0.57), glucagon (0.56), glucose (0.53), diabetes (0.52), glipizide (0.51)"
+hypertension,"hi-per-ten-shun (0.60), portal (0.57), renovascular (0.56), potter (0.56), pulmonary (0.53), pull-mun-ary (0.51)"
+asthma,"quick-relief (0.60), atopic (0.55), copd (0.50), hyperresponsiveness (0.49), theophylline (0.48), allergic (0.47)"
+migraine,"hemiplegic (0.74), aura (0.58), fhm (0.57), triptans (0.55), headache (0.54), fhm1 (0.51)"
+pneumonia,"nu-mo-ne-ah (0.64), carinii (0.58), pneumococcus (0.57), pneumocystis (0.56), sinusitis (0.56), bronchitis (0.56)"
+blood,"oxygenate (0.61), c-reactive (0.58), vessel (0.58), cd34 (0.56), bnp (0.56), separator (0.56)"
+fatigue,"tiredness (0.78), malaise (0.63), nervousness (0.61), shortness (0.61), achiness (0.59), stomachache (0.58)"
+thyroid,"underactive (0.61), hyperthyroidism (0.57), hypothyroidism (0.56), butterfly-shaped (0.55), gland (0.53), thyroxine (0.53)"

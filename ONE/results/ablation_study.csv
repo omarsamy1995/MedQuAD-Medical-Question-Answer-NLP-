@@ -1,0 +1,9 @@
+variant,Macro_F1,Delta_Macro_F1,Hit@1,Delta_Hit@1,Hit@5,Delta_Hit@5,MRR,Delta_MRR
+Full System (Best),0.9254,0.0,0.52,0.0,0.568,0.0,0.5416,0.0
+- Remove Predicted Type Filter,0.9254,0.0,0.836,0.316,0.984,0.416,0.9026,0.361
+- Remove Word2Vec (TF-IDF Only),0.9254,0.0,0.492,-0.028,0.548,-0.02,0.516,-0.0257
+- Remove TF-IDF (Word2Vec Only),0.8772,-0.0481,0.428,-0.092,0.516,-0.052,0.4713,-0.0703
+- Replace TF-IDF-W2V with Mean W2V,0.9254,0.0,0.52,0.0,0.568,0.0,0.5416,0.0
+- Remove Bigrams (Unigrams Only),0.9283,0.003,0.524,0.004,0.572,0.004,0.5451,0.0035
+- Drop Medical Negation Preservation,0.9254,0.0,0.516,-0.004,0.568,0.0,0.5396,-0.002
+- Replace Lemmatization with Stemming,0.9242,-0.0012,0.52,0.0,0.568,0.0,0.5423,0.0007

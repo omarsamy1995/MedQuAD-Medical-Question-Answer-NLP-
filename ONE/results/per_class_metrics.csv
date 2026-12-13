@@ -1,0 +1,16 @@
+question_type,precision,recall,f1_score,support
+information,0.9449,0.9626,0.9536,641
+symptoms,1.0,1.0,1.0,408
+treatment,1.0,0.9973,0.9987,375
+inheritance,1.0,1.0,1.0,218
+frequency,1.0,0.994,0.997,167
+genetic changes,1.0,1.0,1.0,163
+causes,0.9823,1.0,0.9911,111
+exams and tests,1.0,1.0,1.0,94
+research,0.9825,1.0,0.9912,56
+outlook,1.0,1.0,1.0,53
+susceptibility,1.0,1.0,1.0,42
+considerations,0.0,0.0,0.0,34
+prevention,1.0,1.0,1.0,29
+stages,1.0,1.0,1.0,12
+complications,1.0,1.0,1.0,6

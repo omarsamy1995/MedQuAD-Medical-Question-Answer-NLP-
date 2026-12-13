@@ -1,0 +1,6 @@
+retrieval_system,method,type_filter,Hit@1,Hit@5,MRR,n_queries
+Hybrid (0.70 TF-IDF + 0.30 W2V),hybrid,False,0.6254,0.9164,0.7469,299
+Dense Word2Vec (TF-IDF Weighted),word2vec,False,0.6054,0.8796,0.7107,299
+Sparse TF-IDF (Cosine),tfidf,False,0.5585,0.8763,0.6923,299
+Hybrid + Predicted Question-Type Filter,hybrid,True,0.495,0.5853,0.5373,299
+TF-IDF + Predicted Question-Type Filter,tfidf,True,0.4816,0.5686,0.5219,299

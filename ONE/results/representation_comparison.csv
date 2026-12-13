@@ -1,0 +1,6 @@
+representation,feature_dim,val_macro_f1,val_accuracy,hit_at_1,hit_at_5,mrr
+"TF-IDF (1,1) Sparse",2816,0.9488,0.9799,0.712,0.928,0.8109
+"TF-IDF (1,2) Sparse",7065,0.9448,0.9787,0.696,0.928,0.8026
+Word2Vec (Mean) Dense,150,0.9315,0.9648,0.816,0.968,0.8858
+Word2Vec (TF-IDF Weighted) Dense,150,0.853,0.8644,0.76,0.956,0.8428
+Hybrid (TF-IDF + TF-IDF-W2V),7065,0.9448,0.9787,0.76,0.96,0.8545

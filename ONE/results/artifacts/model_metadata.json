@@ -1,0 +1,17 @@
+{
+  "kb_size": 16357,
+  "w2v_vocab_size": 18770,
+  "w2v_doc_mode": "tfidf_weighted",
+  "hybrid_alpha": 0.7,
+  "classifier_type": "linear_svm",
+  "preprocessing_config": {
+    "lowercase": true,
+    "expand_negation_contractions": true,
+    "remove_punctuation": true,
+    "remove_numbers": false,
+    "remove_stopwords": true,
+    "preserve_negations": true,
+    "normalization": "lemmatize",
+    "min_token_len": 2
+  }
+}
